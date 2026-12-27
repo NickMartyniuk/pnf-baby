@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PNF Baby: The private baby tracker built for 3am</title>
+  <meta name="description" content="No account. No server. No ads. No tracking. Your baby's data stays on your devices and in your own iCloud. Log feeds, nursing, pumps, naps, and diapers in a tap.">
+  <link rel="canonical" href="https://pnfbaby.com/">
+  <meta property="og:title" content="PNF Baby: Private Newborn Tracker for iPhone and Apple Watch">
+  <meta property="og:description" content="No account. No server. No ads. No tracking. Your baby's data stays on your devices and in your own iCloud.">
+  <meta property="og:url" content="https://pnfbaby.com/">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#FFF8F5">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/home.css">
+  <link rel="stylesheet" href="/home-b.css">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "PNF Baby",
+        "alternateName": "PNF Baby: Pump, Feed, Nap and Baby Monitor",
+        "operatingSystem": "iOS 18.0 or later, watchOS 26.0 or later",
+        "applicationCategory": "HealthApplication",
+        "url": "https://pnfbaby.com/",
+        "downloadUrl": "https://apps.apple.com/us/app/pnf-baby/id6843338609",
+        "description": "Private-by-design newborn and baby tracker for iPhone and Apple Watch. Log feeds, nursing, pumps, naps, diapers, and weight in a tap, with alarms that ring on silent, partner sharing, and a spare iPhone or Mac cry monitor. No accounts, no ads, no analytics, and no tracking.",
+        "offers": [
+          { "@type": "Offer", "name": "PNF Baby Free Core", "price": "0", "priceCurrency": "USD" },
+          { "@type": "Offer", "name": "PNF Baby Plus Monthly (US)", "price": "13.99", "priceCurrency": "USD" },
+          { "@type": "Offer", "name": "PNF Baby Plus Annual (US)", "price": "70.99", "priceCurrency": "USD" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does PNF Baby require an account or store my data on a company server?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. PNF Baby has no accounts, no ads, no analytics, and no tracking. Everything stays on your devices and in your own iCloud. There is no server on the developer's side, and the App Store privacy label is Data Not Collected." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is free, and what is in PNF Baby Plus?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Free includes feeds, nursing, pumps, naps, diapers, and weight; alarms that ring on silent; widgets; Apple Watch; Siri; a spare iPhone or Mac cry monitor; partner sharing; CSV and PDF export; Sick mode; regional vaccination calendars; and Tips. Plus adds a pump wind-down plan, first foods, check-ups with WHO growth lines, milk stash, and Monitor Pro." }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does PNF Baby Plus cost, and does my partner need a separate subscription?",
+            "acceptedAnswer": { "@type": "Answer", "text": "PNF Baby Plus starts with a 7-day free trial, then costs $13.99 per month or $70.99 per year in the US, or EUR 14.99 per month or EUR 79.99 per year in the EU. One subscription covers the whole household, including your partner's iPhone and the baby monitor." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is PNF Baby a medical or safety device?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. PNF Baby is a tracking aid, not medical advice. The monitor is a convenience, not a medical or safety device." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style data-pnf>
+:root {
+  --rose: #dd5b85;
+  --rose-light: #f488ac;
+  --rose-dark: #c64772;
+  --plum: #2b2241;
+  --ink: #1d1829;
+  --muted: #5d5470;
+  --green: #35c55a;
+  --card: #ffffff;
+  --font: ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; height: auto; }
+a { color: inherit; }
+.wrap { width: min(1140px, calc(100% - 32px)); margin: 0 auto; }
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.brand img {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(221, 91, 133, 0.28);
+}
+
+.apple {
+  width: 15px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.btn, .btn-secondary, .nav-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 750;
+  border: 0;
+}
+.btn, .nav-cta {
+  background: linear-gradient(180deg, #ee79a1 0%, #dd5b85 100%);
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(221, 91, 133, 0.3);
+}
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--plum);
+  border: 1px solid rgba(43, 34, 65, 0.1);
+}
+
+.iphone {
+  background: #1b1a20;
+  border-radius: 42px;
+  padding: 9px;
+  box-shadow: 0 28px 60px rgba(43, 34, 65, 0.22), 0 0 0 1.5px rgba(255, 255, 255, 0.28) inset;
+}
+.iphone img {
+  display: block;
+  width: 100%;
+  border-radius: 34px;
+}
+
+.lower { padding: 28px 0 20px; }
+.lower h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  letter-spacing: -0.03em;
+  color: var(--plum);
+  margin: 0 0 12px;
+}
+.lower p { color: var(--muted); line-height: 1.6; }
+.section { margin-top: 42px; }
+.cards, .faq-list, .price-row { display: grid; gap: 14px; }
+.card, .faq-item, .price-card, .callout, .disclaimer {
+  background: #fff;
+  border: 1px solid rgba(43, 34, 65, 0.06);
+  border-radius: 24px;
+  box-shadow: 0 8px 24px rgba(43, 34, 65, 0.05);
+}
+.card, .faq-item, .price-card { padding: 20px; }
+.price-card.plus { background: linear-gradient(160deg, #fff5f8, #f3effa); }
+.card h3, .faq-item h3, .price-card h3 { margin: 0 0 8px; color: var(--plum); }
+.price-card ul { margin: 10px 0 0; padding-left: 1.15em; }
+.callout, .disclaimer { padding: 18px 20px; margin-top: 18px; }
+.callout { border-left: 4px solid var(--rose); }
+.disclaimer { background: #fff5f8; color: var(--muted); }
+.site-footer {
+  margin-top: 36px;
+  padding: 28px 0 40px;
+  border-top: 1px solid rgba(43, 34, 65, 0.08);
+  color: var(--muted);
+}
+.footer-links { display: flex; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 12px; }
+.footer-links a { color: var(--plum); text-decoration: none; font-weight: 700; }
+.note { font-size: 0.95rem; }
+
+@media (min-width: 800px) {
+  .cards, .price-row { grid-template-columns: 1fr 1fr; }
+  .cards.three { grid-template-columns: 1fr 1fr 1fr; }
+}
+
+body.variant-b { background: #fff9f6; color: var(--plum); }
+.variant-b header {
+  border-bottom: 1px solid rgba(43, 34, 65, 0.07);
+  background: rgba(255, 249, 246, 0.92);
+}
+.variant-b .nav {
+  min-height: 76px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+}
+.variant-b .brand { color: var(--plum); }
+.variant-b .nav-links { display: flex; flex-wrap: wrap; gap: 10px 18px; font-weight: 650; }
+.variant-b .nav-links a { text-decoration: none; color: var(--muted); }
+.variant-b .nav-cta { background: var(--plum); box-shadow: none; }
+.variant-b .hero { text-align: center; padding: 32px 0 12px; }
+.variant-b .app-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid rgba(43, 34, 65, 0.08);
+  padding: 7px 16px 7px 8px;
+  border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(43, 34, 65, 0.05);
+  margin-bottom: 18px;
+  font-weight: 750;
+  font-size: 0.9rem;
+}
+.variant-b .app-badge img { width: 30px; height: 30px; border-radius: 8px; }
+.variant-b .app-badge em { font-style: normal; color: var(--rose-dark); }
+.variant-b h1 {
+  font-weight: 900;
+  font-size: clamp(2.1rem, 6vw, 3.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  max-width: 820px;
+  margin: 0 auto 14px;
+}
+.variant-b .hero-sub { color: var(--muted); max-width: 40rem; margin: 0 auto 22px; font-size: 1.08rem; }
+.variant-b .cta-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+.variant-b .fan-stage {
+  background: radial-gradient(ellipse at 50% 60%, #f7dce6 0%, #efe8fa 48%, rgba(255,249,246,0) 76%);
+  padding: 14px 0 24px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 16px;
+  overflow-x: auto;
+}
+.variant-b .fan-col { display: flex; flex-direction: column; align-items: center; gap: 10px; flex: 0 0 auto; }
+.variant-b .fan-cap {
+  font-size: 0.82rem;
+  font-weight: 750;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.85);
+  padding: 5px 12px;
+  border-radius: 999px;
+  text-align: center;
+  max-width: 100%;
+}
+.variant-b .iphone-side { width: min(168px, 42vw); }
+.variant-b .iphone-center { width: min(196px, 48vw); transform: translateY(-10px); }
+.variant-b .bento { display: grid; gap: 14px; margin: 18px 0; }
+.variant-b .card-white, .variant-b .card-lav {
+  border-radius: 24px;
+  padding: 22px;
+}
+.variant-b .card-white { background: #fff; border: 1px solid rgba(43, 34, 65, 0.07); }
+.variant-b .card-lav { background: #f2ecfa; border: 1px solid #e5dcf3; }
+.variant-b .eyebrow {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rose-dark);
+  margin-bottom: 8px;
+}
+.variant-b .bento h3 { margin: 0 0 8px; }
+.variant-b .bento p { color: var(--muted); }
+.variant-b .mini-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.variant-b .mini-list span { color: var(--rose); font-weight: 900; }
+.variant-b .mini-list span.g { color: #2ead50; }
+@media (max-width: 899px) {
+  .variant-b .fan-stage {
+    gap: 8px;
+    overflow-x: visible;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .variant-b .iphone-side { width: min(108px, 28vw); }
+  .variant-b .iphone-center { width: min(132px, 34vw); }
+  .variant-b .fan-cap {
+    font-size: 0.68rem;
+    padding: 4px 7px;
+    max-width: 30vw;
+  }
+}
+@media (min-width: 900px) {
+  .variant-b .bento { grid-template-columns: 1fr 1fr 1fr; }
+  .variant-b .iphone-side { width: 214px; }
+  .variant-b .iphone-center { width: 242px; }
+  .variant-b .fan-stage { gap: 28px; }
+}
+
+</style>
+</head>
+<meta property="og:site_name" content="Grok Build">
+<meta property="og:image" content="https://pnf-baby.apps.grok.bot/__cursor/preview-card.png?v=izGHPyZ7kxRfuICe50Y-n3">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pnf Baby">
+<meta name="twitter:card" content="summary_large_image"><body class="variant-b">
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/"><img src="data:image/png;base64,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" alt="PNF Baby app icon" width="36" height="36"> PNF Baby</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/private-baby-tracker">Private Baby Tracker</a>
+        <a href="/night-shift-planner">Night Shift Planner</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/support">Support</a>
+      </nav>
+      <a class="nav-cta" data-ab-cta href="https://apps.apple.com/app/apple-store/id6843338609?pt=128320774&amp;ct=web_v_b&amp;mt=8" rel="noopener"><svg class="apple" width="15" height="18" viewBox="0 0 16 20" aria-hidden="true"><path d="M13.3 10.6c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3.1-1.7-1.3-.1-2.5.8-3.2.8-.7 0-1.7-.8-2.8-.7-1.4 0-2.8.8-3.5 2.1-1.5 2.6-.4 6.5 1.1 8.6.7 1 1.6 2.2 2.7 2.1 1.1 0 1.5-.7 2.8-.7 1.3 0 1.7.7 2.8.7 1.2 0 1.9-1 2.6-2.1.8-1.2 1.2-2.4 1.2-2.5 0 0-2.4-.9-2.4-3.3zM11.1 4.2c.6-.7 1-1.7.9-2.7-.9 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6 1 .1 2-.5 2.5-1.2z"/></svg> App Store</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="app-badge">
+        <img src="data:image/png;base64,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" alt="" width="30" height="30">
+        <span>Pump, Feed, Nap and Baby Monitor · <em>Data Not Collected</em></span>
+      </div>
+      <h1>The private baby tracker built for 3am.</h1>
+      <p class="hero-sub">Tap once to log feeds, nursing, pumps, naps, and diapers. Real alarms ring on silent. Your partner stays in sync via iCloud. No account to set up.</p>
+      <div class="cta-row">
+        <a class="btn" data-ab-cta href="https://apps.apple.com/app/apple-store/id6843338609?pt=128320774&amp;ct=web_v_b&amp;mt=8" rel="noopener"><svg class="apple" width="15" height="18" viewBox="0 0 16 20" aria-hidden="true"><path d="M13.3 10.6c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3.1-1.7-1.3-.1-2.5.8-3.2.8-.7 0-1.7-.8-2.8-.7-1.4 0-2.8.8-3.5 2.1-1.5 2.6-.4 6.5 1.1 8.6.7 1 1.6 2.2 2.7 2.1 1.1 0 1.5-.7 2.8-.7 1.3 0 1.7.7 2.8.7 1.2 0 1.9-1 2.6-2.1.8-1.2 1.2-2.4 1.2-2.5 0 0-2.4-.9-2.4-3.3zM11.1 4.2c.6-.7 1-1.7.9-2.7-.9 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6 1 .1 2-.5 2.5-1.2z"/></svg> Download Free on iOS</a>
+        <a class="btn-secondary" href="/night-shift-planner">Try the Free Night Shift Planner</a>
+      </div>
+      <div class="fan-stage">
+        <div class="fan-col">
+          <div class="iphone iphone-side"><img src="/assets/screenshot-3.png" alt="Nursing timer screen" width="780" height="1695"></div>
+          <div class="fan-cap">Nursing timer + Dynamic Island</div>
+        </div>
+        <div class="fan-col">
+          <div class="iphone iphone-center"><img src="/assets/screenshot-1.png" alt="Today screen" width="780" height="1695"></div>
+          <div class="fan-cap">Today at a glance</div>
+        </div>
+        <div class="fan-col">
+          <div class="iphone iphone-side"><img src="/assets/screenshot-4.png" alt="Real alarms schedule" width="780" height="1695"></div>
+          <div class="fan-cap">Alarms that ring on silent</div>
+        </div>
+      </div>
+    </section>
+    <section class="bento">
+      <article class="card-white">
+        <div class="eyebrow">Private by design</div>
+        <h3>Your own iCloud. Zero servers.</h3>
+        <p>No account, no login, no ads, and no analytics SDKs. Everything stays on your devices and in your own iCloud.</p>
+        <ul class="mini-list">
+          <li><span>✓</span> App Privacy: Data Not Collected</li>
+          <li><span>✓</span> Partner sharing and night-shift split</li>
+          <li><span>✓</span> CSV and PDF doctor summary export</li>
+        </ul>
+      </article>
+      <article class="card-white">
+        <div class="eyebrow">Free forever</div>
+        <h3>All core features included.</h3>
+        <p>Use the full daily tracker, reminders, and monitor with no time limit.</p>
+        <ul class="mini-list">
+          <li><span class="g">✓</span> Feeds, nursing, pumps, naps and diapers</li>
+          <li><span class="g">✓</span> Real alarms that ring on silent</li>
+          <li><span class="g">✓</span> Apple Watch, widgets and Siri Shortcuts</li>
+          <li><span class="g">✓</span> Spare iPhone or Mac cry monitor</li>
+        </ul>
+      </article>
+      <article class="card-lav">
+        <div class="eyebrow">Optional upgrade</div>
+        <h3>PNF Baby Plus</h3>
+        <p>7-day free trial, then $13.99/mo or $70.99/yr. One plan covers the whole household.</p>
+        <ul class="mini-list">
+          <li><span>✓</span> Monitor Pro: live sound, white noise and timeline</li>
+          <li><span>✓</span> Pump wind-down plan and milk stash</li>
+          <li><span>✓</span> First foods and WHO growth check-ups</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+  
+  <div class="wrap lower">
+    <section class="section">
+      <h2>Free Core vs PNF Baby Plus</h2>
+      <p>Daily logging stays free. Plus is optional. One subscription covers the whole household.</p>
+      <div class="price-row">
+        <article class="price-card">
+          <h3>Free Core</h3>
+          <p>No account, no ads, no time limit.</p>
+          <ul>
+            <li>Feeds, nursing, pumps, naps, diapers, and weight</li>
+            <li>Alarms that ring even on silent</li>
+            <li>Lock Screen, Dynamic Island, and Home Screen widgets</li>
+            <li>Apple Watch, Siri, and Shortcuts</li>
+            <li>Spare iPhone or Mac cry monitor</li>
+            <li>Partner sharing and night-shift split</li>
+            <li>CSV export and PDF doctor summary</li>
+            <li>Sick mode for doses and temperatures</li>
+            <li>Regional vaccination calendars: US, UK, and Spain</li>
+            <li>"Just feeds and sleep" mode and Tips</li>
+          </ul>
+        </article>
+        <article class="price-card plus">
+          <h3>PNF Baby Plus (optional)</h3>
+          <p>7-day free trial. One subscription covers the whole household.</p>
+          <ul>
+            <li>Pump wind-down plan</li>
+            <li>First foods</li>
+            <li>Check-ups with WHO growth lines</li>
+            <li>Milk stash</li>
+            <li>Monitor Pro: live sound, cry alert sensitivity, white noise, and night timeline</li>
+          </ul>
+          <p><strong>US:</strong> $13.99/month or $70.99/year<br>
+          <strong>EU:</strong> EUR 14.99/month or EUR 79.99/year</p>
+          <p><a class="btn" data-ab-cta href="https://apps.apple.com/app/apple-store/id6843338609?pt=128320774&amp;ct=web_v_b&amp;mt=8" rel="noopener">Get PNF Baby on iOS</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Made for tired parents</h2>
+      <div class="callout">
+        <p>Built by a new parent for those 3am feeds. Fast to open, easy to share on night shifts, and private by default. No account. No ads. No company server holding your baby's day.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Free Night Shift Planner</h2>
+      <p>Need a clear night plan with your partner? Use the free <a href="/night-shift-planner">Newborn Night Shift Planner</a>. It runs in your browser, stores nothing on a server, and only schedules parents' rest.</p>
+    </section>
+
+    <section class="section">
+      <h2>Frequently asked questions</h2>
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>Does PNF Baby require an account or store my data on a company server?</h3>
+          <p>No. No accounts, no ads, no analytics, and no tracking. Logs stay on your devices and in your own iCloud. The App Store privacy label is Data Not Collected.</p>
+        </article>
+        <article class="faq-item">
+          <h3>What is free, and what is in PNF Baby Plus?</h3>
+          <p>Free includes feeds, nursing, pumps, naps, diapers, and weight; alarms that ring on silent; widgets; Apple Watch; Siri; a spare iPhone or Mac cry monitor; partner sharing; CSV and PDF export; Sick mode; regional vaccination calendars; and Tips. Plus adds a pump wind-down plan, first foods, check-ups with WHO growth lines, milk stash, and Monitor Pro.</p>
+        </article>
+        <article class="faq-item">
+          <h3>How much does PNF Baby Plus cost, and does my partner need a separate subscription?</h3>
+          <p>Plus starts with a 7-day free trial, then $13.99 per month or $70.99 per year in the US, or EUR 14.99 per month or EUR 79.99 per year in the EU. One subscription covers the whole household, including your partner's iPhone and the baby monitor.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Is PNF Baby a medical or safety device?</h3>
+          <p>No. PNF Baby is a tracking aid, not medical advice. The monitor is a convenience, not a medical or safety device.</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="disclaimer">
+      <strong>Important notes:</strong> PNF Baby is a tracking aid, not medical advice. Sick mode only counts time between doses; the dose and gap come from the medicine leaflet or your doctor. Feed targets and pump guidance are customizable guides you can adjust. The monitor is a convenience, not a medical or safety device.
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/private-baby-tracker">Private Baby Tracker</a>
+        <a href="/night-shift-planner">Night Shift Planner</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/support">Support</a>
+        <a data-ab-cta href="https://apps.apple.com/app/apple-store/id6843338609?pt=128320774&amp;ct=web_v_b&amp;mt=8" rel="noopener">App Store (US)</a>
+        <a href="mailto:team@pnfbaby.com">team@pnfbaby.com</a>
+      </div>
+      <p>Built by a new parent for those 3am feeds. Private by design: no accounts, no ads, no analytics, no tracking.</p>
+      <p>PNF Baby is a tracking aid, not medical advice. The monitor is a convenience, not a medical or safety device.</p>
+    </div>
+  </footer>
+  <!--PNF_AB-->
+</body>
+</html>
