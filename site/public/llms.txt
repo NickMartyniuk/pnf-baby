@@ -1,0 +1,55 @@
+# PNF Baby
+
+> PNF Baby is a private-by-design newborn and baby tracker for iPhone and Apple Watch. No account, no server, no ads, no analytics, and no tracking. All data stays on the parent's devices and in their own iCloud.
+
+## Quick Facts
+- App Name: PNF Baby ("Pump, Feed, Nap & Baby Monitor")
+- Built by a new parent for those 3am feeds
+- Platform: iPhone (iOS 18.0 or later) and Apple Watch (watchOS 26.0 or later)
+- US App Store URL: https://apps.apple.com/us/app/pnf-baby/id6843338609
+- Website: https://pnfbaby.com
+- Support Email: team@pnfbaby.com
+- App Store Privacy Label: Data Not Collected
+- Age rating: 4+
+- Categories: Health & Fitness, Lifestyle
+
+## Privacy Architecture
+- No account or login required.
+- No developer-run backend server storing user data.
+- No third-party analytics SDKs, ad networks, or behavioral tracking.
+- Data is stored locally on the user's devices and synced via the user's own Apple iCloud.
+- Full data export via CSV and 7-, 14-, or 30-day PDF doctor summary.
+- This website uses no third-party analytics, ads, or personal tracking. The homepage uses one functional cookie, pnf_ab, to keep the layout consistent, and anonymous aggregate totals of homepage views and App Store button clicks.
+
+## Free Core Features
+- Tap-to-log feeds (ml or oz), nursing timer per side (Lock Screen and Dynamic Island), pumps, naps, wet and dirty diapers, and weight.
+- Real alarms that ring even when the iPhone is on silent. Daily reminders such as vitamin D, shared by both phones.
+- Home Screen and Lock Screen widgets, plus Live Activities.
+- Partner sharing with night-shift split so only the on-duty parent's phone rings. Sync uses the family's own iCloud.
+- Spare iPhone (iOS 18 or later) or Mac cry monitor. Crying is recognized on-device. Alerts include a short clip.
+- Apple Watch app: log a feed, pump, nap, or diaper, time nursing, and see the last feed and next pump.
+- Siri and Shortcuts for logging feeds, diapers, and naps.
+- History, weekly and monthly charts, CSV export, and PDF doctor summary.
+- Sick mode for medicine doses and temperatures, using the gap the parent sets.
+- Vaccination tracking by own dates, or regional calendars: US CDC or AAP, UK NHS, and Spain.
+- Optional "just feeds and sleep" mode.
+- Tips: short sourced notes for hard moments.
+
+## PNF Baby Plus (Optional Subscription)
+- 7-day free trial for new subscribers.
+- US Pricing: $13.99/month or $70.99/year.
+- EU Pricing: EUR 14.99/month or EUR 79.99/year.
+- One subscription covers the whole household, including the partner's iPhone and the baby monitor.
+- Includes: pump wind-down plan, first foods, check-ups with WHO growth lines, milk stash, and Monitor Pro (live sound, cry alert sensitivity, white noise, night timeline).
+
+## Important Disclaimers
+- PNF Baby is a tracking aid, not medical advice. Sick mode only counts time; dose and gap must come from the medicine leaflet or a doctor.
+- The monitor is a convenience, not a medical or safety device.
+- Feed targets and pump guidance are customizable guides the parent can adjust.
+
+## Pages
+- [Home](https://pnfbaby.com/): Overview of PNF Baby features, privacy model, Free vs Plus, and FAQ.
+- [Private Baby Tracker](https://pnfbaby.com/private-baby-tracker): No-account, on-device and iCloud privacy model compared with typical cloud trackers.
+- [Newborn Night Shift Planner](https://pnfbaby.com/night-shift-planner): Free, no-signup tool to split parents' night rest. Scheduling only. Stores nothing on any server.
+- [Privacy](https://pnfbaby.com/privacy): Data Not Collected privacy statement for the app and this website.
+- [Support](https://pnfbaby.com/support): Help and contact at team@pnfbaby.com.

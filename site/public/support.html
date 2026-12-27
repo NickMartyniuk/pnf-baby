@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support | PNF Baby</title>
+  <meta name="description" content="Get help with PNF Baby. Email team@pnfbaby.com. No account is required to use the app. Data stays on your devices and in your own iCloud.">
+  <link rel="canonical" href="https://pnfbaby.com/support">
+  <meta property="og:title" content="Support | PNF Baby">
+  <meta property="og:description" content="Email team@pnfbaby.com for help with PNF Baby.">
+  <meta property="og:url" content="https://pnfbaby.com/support">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#FFF8F5">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+  <style data-pnf>
+:root {
+  --rose: #dd5b85;
+  --rose-light: #f488ac;
+  --rose-dark: #c64772;
+  --plum: #2b2241;
+  --plum-deep: #201933;
+  --muted: #5d5470;
+  --cream: #fff8f5;
+  --lavender: #f3effa;
+  --card: #ffffff;
+  --line: rgba(43, 34, 65, 0.08);
+  --green: #35c55a;
+  --shadow: 0 10px 28px rgba(43, 34, 65, 0.06);
+  --radius: 24px;
+  --max: 1120px;
+  --font: ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--plum);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--rose-dark); text-underline-offset: 0.16em; }
+a:hover { color: var(--rose); }
+
+:focus-visible {
+  outline: 3px solid var(--rose);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -48px;
+  background: var(--plum);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 10px;
+  z-index: 20;
+}
+.skip-link:focus { top: 12px; }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 248, 245, 0.92);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner,
+.container,
+.footer-inner {
+  width: min(var(--max), calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.header-inner {
+  min-height: 72px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+  padding: 12px 0;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--plum);
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.brand img {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(221, 91, 133, 0.28);
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 650;
+  padding: 8px 2px;
+}
+
+.nav a[aria-current="page"] { color: var(--plum); }
+
+.nav a.nav-cta,
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 750;
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  background: linear-gradient(180deg, #ee79a1 0%, #dd5b85 100%);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(221, 91, 133, 0.28);
+}
+
+.nav a.nav-cta:hover,
+.btn-primary:hover { color: #fff; filter: brightness(0.98); }
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 750;
+  background: #fff;
+  color: var(--plum);
+  border: 1.5px solid rgba(43, 34, 65, 0.12);
+  cursor: pointer;
+  font: inherit;
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+main { padding: 28px 0 64px; }
+
+.hero { padding: 18px 0 8px; }
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid rgba(221, 91, 133, 0.18);
+  color: var(--rose-dark);
+  font-size: 0.86rem;
+  font-weight: 750;
+}
+
+h1, h2, h3 {
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin: 0 0 12px;
+  color: var(--plum);
+}
+
+h1 { font-size: clamp(2rem, 5.4vw, 3.3rem); max-width: 16ch; }
+h2 { font-size: clamp(1.45rem, 3vw, 2rem); }
+h3 { font-size: 1.15rem; }
+
+.lead {
+  font-size: 1.12rem;
+  color: var(--muted);
+  max-width: 64ch;
+}
+
+section { margin-top: 42px; }
+
+.grid-2, .trust-strip, .faq-list, .feature-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.card, .trust-item, .faq-item, .callout, .disclaimer, .price-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.trust-item, .card, .faq-item, .price-card { padding: 18px; }
+.card-accent, .price-card.plus {
+  background: linear-gradient(160deg, #fff5f8 0%, #f3effa 100%);
+  border-color: rgba(221, 91, 133, 0.22);
+}
+
+.callout, .disclaimer { padding: 18px 20px; }
+.callout { border-left: 4px solid var(--rose); }
+.disclaimer { margin-top: 36px; background: #fff5f8; }
+
+.muted, .note-inline { color: var(--muted); }
+.note-inline { font-size: 0.95rem; }
+
+.card ul, .price-card ul { margin: 10px 0 0; padding-left: 1.15em; }
+.card li, .price-card li { margin: 0.4em 0; }
+
+.price-row { display: grid; gap: 16px; }
+.price-tag { margin-top: 8px; }
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #fff;
+  margin-top: 16px;
+}
+
+table { width: 100%; border-collapse: collapse; min-width: 640px; }
+th, td { text-align: left; vertical-align: top; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+th { background: var(--lavender); font-size: 0.92rem; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+
+.form-grid { display: grid; gap: 14px; }
+.field label { display: block; font-weight: 750; margin-bottom: 6px; }
+.field input, .field select {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--plum);
+  font: inherit;
+}
+
+.hidden { display: none; }
+.status-msg { min-height: 1.4em; color: var(--rose-dark); font-weight: 750; }
+
+.pill {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--lavender);
+  font-size: 0.85rem;
+}
+.pill-on { background: rgba(221, 91, 133, 0.14); color: var(--rose-dark); font-weight: 750; }
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 28px 0 40px;
+  color: var(--muted);
+  background: #fff;
+}
+.footer-links { display: flex; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 12px; }
+.footer-links a { color: var(--plum); text-decoration: none; font-weight: 650; }
+
+.prose h2 { margin-top: 28px; }
+.prose p, .prose li { max-width: 68ch; }
+
+.stats-grid { display: grid; gap: 14px; }
+.stats-card strong { display: block; font-size: 1.6rem; letter-spacing: -0.03em; }
+
+@media (min-width: 720px) {
+  .trust-strip, .grid-2, .price-row, .stats-grid { grid-template-columns: 1fr 1fr; }
+  .feature-grid, .form-grid { grid-template-columns: 1fr 1fr; }
+  h1 { max-width: 18ch; }
+}
+
+@media (min-width: 980px) {
+  .feature-grid { grid-template-columns: 1fr 1fr 1fr; }
+  .stats-grid { grid-template-columns: 1fr 1fr 1fr; }
+}
+
+@media (max-width: 719px) {
+  .site-header { position: static; }
+  .header-inner { min-height: 0; padding: 10px 0; }
+  .nav { width: 100%; gap: 4px 12px; }
+  .nav a { font-size: 0.9rem; padding: 4px 0; }
+  .nav a.nav-cta { min-height: 40px; padding: 8px 14px; }
+  .table-wrap.stack-sm { overflow: visible; border: 0; background: transparent; box-shadow: none; }
+  .table-wrap.stack-sm table,
+  .table-wrap.stack-sm thead,
+  .table-wrap.stack-sm tbody,
+  .table-wrap.stack-sm th,
+  .table-wrap.stack-sm td,
+  .table-wrap.stack-sm tr { display: block; width: 100%; min-width: 0; }
+  .table-wrap.stack-sm thead { display: none; }
+  .table-wrap.stack-sm tr {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    margin-bottom: 12px;
+    padding: 6px 0;
+    box-shadow: var(--shadow);
+  }
+  .table-wrap.stack-sm td { border: 0; padding: 8px 16px; }
+  .table-wrap.stack-sm td::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 2px;
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+}
+
+@media print {
+  .site-header, .site-footer, .no-print, .skip-link, .btn-row { display: none !important; }
+  body { background: #fff; color: #000; }
+}
+
+</style>
+</head>
+<meta property="og:site_name" content="Grok Build">
+<meta property="og:image" content="https://pnf-baby.apps.grok.bot/__cursor/preview-card.png?v=izGHPyZ7kxRfuICe50Y-n3">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pnf Baby">
+<meta name="twitter:card" content="summary_large_image"><body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">
+        <img src="data:image/png;base64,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" alt="PNF Baby app icon" width="36" height="36">
+        PNF Baby
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/private-baby-tracker">Privacy model</a>
+        <a href="/night-shift-planner">Night Shift Planner</a>
+        <a href="/support" aria-current="page">Support</a>
+        <a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6843338609?pt=128320774&amp;ct=web_support&amp;mt=8" rel="noopener">App Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero">
+      <span class="eyebrow">Support</span>
+      <h1>Need a hand?</h1>
+      <p class="lead">Email <a href="mailto:team@pnfbaby.com">team@pnfbaby.com</a>. No login needed. Include your iPhone model, iOS version, and a short description of what happened.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="mailto:team@pnfbaby.com">Email support</a>
+        <a class="btn btn-secondary" href="https://apps.apple.com/app/apple-store/id6843338609?pt=128320774&amp;ct=web_support&amp;mt=8" rel="noopener">Open the US App Store</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Quick answers</h2>
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>Which devices work?</h3>
+          <p>iPhone with iOS 18.0 or later, and Apple Watch with watchOS 26.0 or later. A spare iPhone with iOS 18 or later, or a Mac, can run the cry monitor.</p>
+        </article>
+        <article class="faq-item">
+          <h3>How do I share with my partner?</h3>
+          <p>Invite by AirDrop, Messages, or Mail. Both phones see and update the same log through your own iCloud. Night shift means only the on-duty phone rings. Each partner needs an iPhone. Sharing is free.</p>
+        </article>
+        <article class="faq-item">
+          <h3>How do I export for a doctor visit?</h3>
+          <p>From History, export CSV or make a PDF summary for the last 7, 14, or 30 days. Both are free. PNF Baby is a tracking aid, not medical advice.</p>
+        </article>
+        <article class="faq-item">
+          <h3>How do I manage Plus?</h3>
+          <p>Plus is an optional App Store subscription with a 7-day free trial for new subscribers. US prices are $13.99/month or $70.99/year. EU prices are EUR 14.99/month or EUR 79.99/year. One subscription covers the household. Manage or cancel in iPhone Settings, under your name, then Subscriptions.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Where is my data?</h3>
+          <p>On your devices and in your own iCloud. The App Store privacy label is Data Not Collected. Read the <a href="/privacy">privacy policy</a> or the <a href="/private-baby-tracker">privacy model page</a>.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Is the cry monitor a safety device?</h3>
+          <p>No. The monitor is a convenience, not a medical or safety device.</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="disclaimer">
+      <strong>Important notes:</strong> PNF Baby is a tracking aid, not medical advice. Sick mode only counts time; dose and gap come from the medicine leaflet or your doctor. The monitor is a convenience, not a medical or safety device.
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/private-baby-tracker">Private Baby Tracker</a>
+        <a href="/night-shift-planner">Night Shift Planner</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/support">Support</a>
+        <a href="https://apps.apple.com/app/apple-store/id6843338609?pt=128320774&amp;ct=web_support&amp;mt=8" rel="noopener">App Store (US)</a>
+        <a href="mailto:team@pnfbaby.com">team@pnfbaby.com</a>
+      </div>
+      <p>Built by a new parent for those 3am feeds. Private by design: no accounts, no ads, no analytics, no tracking.</p>
+    </div>
+  </footer>
+</body>
+</html>

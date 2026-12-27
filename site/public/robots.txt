@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /ab-stats
+Disallow: /api/
+
+Sitemap: https://pnfbaby.com/sitemap.xml
